@@ -378,10 +378,10 @@ html, body { overscroll-behavior-y: contain; }
       <span class="cover"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4m0 1a1 1 0 0 1 1 -1h14a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-14a1 1 0 0 1 -1 -1z" /><path d="M4 8l16 0" /><path d="M8 4l0 4" /></svg><span class="num one">ホームページ</span><span class="catch">教会の公式サイト</span></span>
       <span class="open"><span></span></span>
     </a>
-    <button type="button" class="card hcard c4" data-go="note" data-updated="2026-11-29">
+    <a class="card hcard c4" data-go="note" data-updated="2026-12-04" href="https://note.com/betaniyanikki/n/nf4707f6ffcc6" target="_blank" rel="noopener">
       <span class="cover"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 7l3 3"/></svg><span class="num one">note</span><span class="catch">牧師のコラム</span></span>
       <span class="open"><span></span></span>
-    </button>
+    </a>
     <button type="button" class="card hcard c4" data-go="sns">
       <span class="cover"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4z"/><path d="M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/><path d="M16.5 7.5v.01"/></svg><span class="num one">SNS</span><span class="catch">Instagram<small>・Facebook</small></span></span>
       <span class="open"><span></span></span>
@@ -860,7 +860,7 @@ html, body { overscroll-behavior-y: contain; }
     document.querySelectorAll(".panel").forEach(function (p) { p.classList.toggle("on", p.id === id); });
     window.scrollTo(0, 0);
   }
-  document.querySelectorAll("[data-go]").forEach(function (b) {
+  document.querySelectorAll("[data-go]:not(a)").forEach(function (b) {
     b.addEventListener("click", function () { go(b.dataset.go); });
   });
 
@@ -902,7 +902,7 @@ html, body { overscroll-behavior-y: contain; }
   var seen = {};
   try { seen = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) {}
   var today = new Date();
-  document.querySelectorAll("button.hcard[data-updated]").forEach(function (b) {
+  document.querySelectorAll(".hcard[data-updated]").forEach(function (b) {
     var up = b.getAttribute("data-updated"), go = b.dataset.go;
     var d = new Date(up + "T00:00:00");
     if (isNaN(d) || (today - d) / 86400000 > DAYS) return;
