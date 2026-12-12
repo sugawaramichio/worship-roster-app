@@ -337,8 +337,8 @@ html, body { overscroll-behavior-y: contain; }
 
   <!-- 最初の画面: 大きな窓。ここから各項目へ降りていく。宣教・新会堂などは、ここに窓を足していく -->
   <div class="cards home" id="home">
-    <button type="button" class="card hcard c1" data-go="shuho" data-updated="2026-12-06">
-      <span class="cover"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6h3a1 1 0 0 1 1 1v11a2 2 0 0 1 -4 0v-13a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1v12a3 3 0 0 0 3 3h11" /><path d="M8 8l4 0" /><path d="M8 12l4 0" /><path d="M8 16l4 0" /></svg><span class="num">今週の週報</span><span class="catch">№245<small>2026年12月6日</small></span></span>
+    <button type="button" class="card hcard c1" data-go="shuho" data-updated="2026-12-13">
+      <span class="cover"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6h3a1 1 0 0 1 1 1v11a2 2 0 0 1 -4 0v-13a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1v12a3 3 0 0 0 3 3h11" /><path d="M8 8l4 0" /><path d="M8 12l4 0" /><path d="M8 16l4 0" /></svg><span class="num">今週の週報</span><span class="catch">№246<small>2026年12月13日</small></span></span>
       <span class="open"><span></span></span>
     </button>
     <button type="button" class="card hcard c3" data-go="sermon" data-updated="2026-12-06">
@@ -414,28 +414,33 @@ html, body { overscroll-behavior-y: contain; }
   <!-- 週報 -->
   <section class="panel" id="shuho" role="region" aria-label="週報">
     <button type="button" class="back" data-go="home">← もどる</button>
-    <p class="issue"><small>今週の週報</small>№245　2026年12月6日</p>
+    <p class="issue"><small>今週の週報</small>№246　2026年12月13日　クリスマスコンサート礼拝</p>
 
     <div class="cards">
 
     <details class="card c1">
       <summary>
-        <div class="cover"><div class="num">今週の礼拝プログラム</div><p class="catch">祝祷　田中師</p></div>
+        <div class="cover"><div class="num">今週の礼拝プログラム</div><p class="catch">クリスマスコンサート礼拝</p></div>
         <div class="open"><span></span></div>
       </summary>
     <div class="sp on" id="s-program">
-      <h2>今週の礼拝プログラム</h2>
+      <h2>クリスマスコンサート礼拝</h2>
+      <p class="note">ゲスト　光と風ミニストリー（フルート　山本愛生／ピアノ　山本紫）</p>
       <ol class="plain flow">
-        <li><b>1</b>祈り</li>
-        <li><b>2</b>賛美</li>
-        <li><b>3</b>主の祈り／使徒信条／ウェルカムタイム</li>
-        <li><b>4</b>賛美／献金</li>
-        <li><b>5</b>聖餐式</li>
-        <li class="hl"><b>6</b>メッセージ<small>大田裕作師（アンテオケ宣教会総主事）</small></li>
-        <li><b>7</b>祝祷（田中師）</li>
+        <li><b>1</b>賛美</li>
+        <li><b>2</b>祈り</li>
+        <li class="hl"><b>3</b>コンサート<small>光と風ミニストリー</small></li>
+        <li><b>4</b>クリスマスメッセージ</li>
+        <li><b>5</b>賛美「きよしこの夜」</li>
+        <li><b>6</b>祝福のお祈り</li>
+        <li><b>7</b>アナウンス</li>
+        <li><b>8</b>クリスマスポットラックランチ</li>
       </ol>
-      <p class="note" style="margin-top:12px">※献金は教会の大切な礼拝の一つであり、各人の信仰によって全く自由に捧げるものです。初めての方はお気になさらず、献金箱をそのまま横の席にお渡し下さい。</p>
-      <div class="blessing">主イエス・キリストの恵み、神の愛、聖霊の交わりが、<br>あなたがた一同と共にありますように。<small>コリントⅡ　13：13</small></div>
+      <h3>献金についてのお知らせ</h3>
+      <p class="note">本日は献金箱を回しません。会堂の後ろに献金箱を設置しております。教会の皆様、礼拝献金を捧げられる方は、どうぞご自由にその献金箱にお捧げください。</p>
+      <h3>クリスマスプレゼントのお知らせ</h3>
+      <p class="note">はじめての方・お久しぶりの方には、ささやかなクリスマスプレゼントをご用意しています。玄関でお受け取りください。ユースと子どもたちにも、今年もプレゼントを用意しています。</p>
+      <div class="blessing">今日ダビデの町で、あなたがたのために救い主がお生まれになりました。この方こそ主キリストです。<small>ルカ2:11</small></div>
     </div>
     </details>
 
@@ -476,8 +481,7 @@ html, body { overscroll-behavior-y: contain; }
     <div class="sp on" id="s-news">
       <h2>お知らせ</h2>
       <ul class="plain">
-        <li><b>12月13日（日）</b>クリスマスコンサート礼拝<small>礼拝後はポットラッククリスマスランチ。炊き込みご飯とジュースは教会で準備します。ほかは自由に持ち寄ってください</small></li>
-        <li><b>12月20日（日）</b>クリスマス礼拝</li>
+        <li><b>12月20日（日）</b>10:30〜　クリスマス礼拝<small>ご家族やお友だちをお誘いください</small></li>
         <li><b>12月27日（日）</b>礼拝後　大掃除、その後羊会</li>
       </ul>
       <!-- クリスマス駐車場の案内図(2026年12月20日まで。週報のお知らせ更新でも残す) -->
