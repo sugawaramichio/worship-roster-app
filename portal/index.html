@@ -353,8 +353,8 @@ html, body { overscroll-behavior-y: contain; }
 
   <!-- 最初の画面: 大きな窓。ここから各項目へ降りていく。宣教・新会堂などは、ここに窓を足していく -->
   <div class="cards home" id="home">
-    <button type="button" class="card hcard c1" data-go="shuho" data-updated="2026-12-20">
-      <span class="cover"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6h3a1 1 0 0 1 1 1v11a2 2 0 0 1 -4 0v-13a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1v12a3 3 0 0 0 3 3h11" /><path d="M8 8l4 0" /><path d="M8 12l4 0" /><path d="M8 16l4 0" /></svg><span class="num">今週の週報</span><span class="catch">№247<small>2026年12月20日</small></span></span>
+    <button type="button" class="card hcard c1" data-go="shuho" data-updated="2026-12-27">
+      <span class="cover"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6h3a1 1 0 0 1 1 1v11a2 2 0 0 1 -4 0v-13a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1v12a3 3 0 0 0 3 3h11" /><path d="M8 8l4 0" /><path d="M8 12l4 0" /><path d="M8 16l4 0" /></svg><span class="num">今週の週報</span><span class="catch">№248<small>2026年12月27日</small></span></span>
       <span class="open"><span></span></span>
     </button>
     <button type="button" class="card hcard c3" data-go="sermon" data-updated="2026-12-20">
@@ -430,30 +430,27 @@ html, body { overscroll-behavior-y: contain; }
   <!-- 週報 -->
   <section class="panel" id="shuho" role="region" aria-label="週報">
     <button type="button" class="back" data-go="home">← もどる</button>
-    <p class="issue"><small>今週の週報</small>№247　2026年12月20日</p>
+    <p class="issue"><small>今週の週報</small>№248　2026年12月27日</p>
 
     <div class="cards">
 
     <details class="card c1">
       <summary>
-        <div class="cover"><div class="num">今週の礼拝プログラム</div><p class="catch">クリスマス礼拝</p></div>
+        <div class="cover"><div class="num">今週の礼拝プログラム</div><p class="catch">祝祷　朝山長老</p></div>
         <div class="open"><span></span></div>
       </summary>
     <div class="sp on" id="s-program">
-      <h2>クリスマス礼拝</h2>
+      <h2>今週の礼拝プログラム</h2>
       <ol class="plain flow">
         <li><b>1</b>祈り</li>
         <li><b>2</b>賛美</li>
         <li><b>3</b>主の祈り／使徒信条／ウェルカムタイム</li>
         <li><b>4</b>賛美／献金</li>
-        <li><b>5</b>Remember and Give Thanks／スライドショー<small>「主をほめたたえよ。主が良くしてくださったことを何一つ忘れるな。」詩篇103:2</small></li>
-        <li><b>6</b>メッセージ</li>
-        <li><b>7</b>キャンドルサービス「きよしこの夜」</li>
-        <li><b>8</b>祝祷（牧師）</li>
-        <li><b>9</b>記念撮影</li>
+        <li><b>5</b>メッセージ</li>
+        <li><b>6</b>祝祷（朝山長老）</li>
       </ol>
-      <p class="note">献金は教会の大切な礼拝の一つであり、各人の信仰によって全く自由に捧げるものです。初めての方はお気になさらず、献金箱をそのまま横の席にお渡しください。</p>
-      <p class="note">記念撮影のあとは、コーヒーとおやつを召し上がってからお帰りください。</p>
+      <p class="note" style="margin-top:12px">※献金は教会の大切な礼拝の一つであり、各人の信仰によって全く自由に捧げるものです。初めての方はお気になさらず、献金箱をそのまま横の席にお渡し下さい。</p>
+      <div class="blessing">主イエス・キリストの恵み、神の愛、聖霊の交わりが、<br>あなたがた一同と共にありますように。<small>コリントⅡ　13：13</small></div>
     </div>
     </details>
 
@@ -494,15 +491,10 @@ html, body { overscroll-behavior-y: contain; }
     <div class="sp on" id="s-news">
       <h2>お知らせ</h2>
       <ul class="plain">
-        
         <li><b>12月27日（日）</b>礼拝後　大掃除、その後羊会</li>
         <li><b>1月17日（日）</b>12:30〜　CSスペシャル「ジーザスクエスチョン大会」</li>
       </ul>
-      <!-- クリスマス駐車場の案内図(2026年12月20日まで。週報のお知らせ更新でも残す) -->
-      <h2>クリスマスの駐車場</h2>
-      <p>12月13日（日）・20日（日）の案内図です。画像をタップすると大きく開きます。</p>
-      <a href="media/parking_omiya.jpg" target="_blank" rel="noopener"><img style="width:100%;height:auto;border-radius:12px;margin:8px 0" alt="御宮町月極駐車場の案内図。17・18・20・22・23番の空いているところにお停めください" src="media/parking_omiya.jpg" loading="lazy"></a>
-      <a href="media/parking_akane.jpg" target="_blank" rel="noopener"><img style="width:100%;height:auto;border-radius:12px;margin:8px 0" alt="呉服店あかねの横の駐車場の案内図。4・26・27・28・29番の空いているところにお停めください" src="media/parking_akane.jpg" loading="lazy"></a>
+      <p class="note">※CSスペシャルの質問シートを、1月3日・10日の2週にわたって配ります。</p>
     </div>
     </details>
 
@@ -571,24 +563,24 @@ html, body { overscroll-behavior-y: contain; }
     <button type="button" class="back" data-go="home">← もどる</button>
     <p class="issue"><small>ATTENDANCE</small>礼拝出席</p>
 
-    <p class="label">先週の日曜礼拝　12月13日(日)</p>
+    <p class="label">先週の日曜礼拝　12月20日(日)</p>
     <div class="dash">
       <div class="big now">
-        <span class="val">47人</span>
-        <small>大人 37人　／　子ども 10人</small>
+        <span class="val">39人</span>
+        <small>大人 28人　／　子ども 11人</small>
       </div>
     </div>
 
     <p class="label">2026年の平均</p>
     <div class="dash">
       <div class="big">
-        <b>1月～12月13日の礼拝　1回あたり</b>
-        <span class="val">30.5人</span>
-        <small>記録のある39回の平均です</small>
+        <b>1月～12月20日の礼拝　1回あたり</b>
+        <span class="val">30.8人</span>
+        <small>記録のある40回の平均です</small>
       </div>
       <div class="pair">
-        <div><b>大人</b><span class="val">23.1人</span></div>
-        <div><b>子ども</b><span class="val">7.4人</span></div>
+        <div><b>大人</b><span class="val">23.3人</span></div>
+        <div><b>子ども</b><span class="val">7.5人</span></div>
       </div>
     </div>
   </section>
